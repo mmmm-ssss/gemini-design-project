@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property 목록 - VPMS 웹 포탈</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="app-sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-brand">
+                    <span>VPMS</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <span class="nav-icon">📊</span>
+                        대시보드
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="list.html" class="nav-link active">
+                        <span class="nav-icon">📋</span>
+                        Property 목록
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <span class="nav-icon">🔔</span>
+                        구독 설정
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="admin.html" class="nav-link">
+                        <span class="nav-icon">⚙️</span>
+                        관리자
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="header-left">
+                    <button class="btn-toggle-sidebar" id="sidebar-toggle">☰</button>
+                    <h2 class="h3 mb-0">Vehicle Property 관리</h2>
+                </div>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <div class="avatar">H</div>
+                        <span>홍길동</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <div class="app-content">
+                <div class="filter-row">
+                    <div class="filter-item">
+                        <label class="form-label" for="filterPeriod">기간</label>
+                        <select id="filterPeriod" class="form-select">
+                            <option>전체</option>
+                            <option>최근 1주일</option>
+                            <option>최근 1개월</option>
+                            <option>최근 3개월</option>
+                        </select>
+                    </div>
+                    <div class="filter-item" style="flex: 2;">
+                        <label class="form-label" for="searchKeyword">검색 키워드</label>
+                        <input type="text" id="searchKeyword" class="form-control"
+                            placeholder="Property ID, Name, CAN 신호 검색">
+                    </div>
+                    <div class="filter-item">
+                        <label class="form-label" for="filterType">Type Filter</label>
+                        <select id="filterType" class="form-select">
+                            <option>전체</option>
+                            <option>FLOAT</option>
+                            <option>INT32</option>
+                            <option>BOOLEAN</option>
+                        </select>
+                    </div>
+                    <div class="filter-item" style="flex: 0 0 auto;">
+                        <button class="btn btn-primary" style="height: 38px;">조회</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">목록 (총 125건)</h3>
+                        <button class="btn btn-sm btn-primary">+ 신규 생성 요청</button>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table mb-0">
+                                <thead>
+                                    <tr>
+                                        <th>Property ID</th>
+                                        <th>Name</th>
+                                        <th>Type</th>
+                                        <th>Access</th>
+                                        <th>상태</th>
+                                        <th>최근 업데이트</th>
+                                        <th>관리</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>VP_1001</td>
+                                        <td>Engine_Speed</td>
+                                        <td>INT32</td>
+                                        <td>READ</td>
+                                        <td><span class="badge badge-success">승인 완료</span></td>
+                                        <td>2024-10-25 09:00</td>
+                                        <td><a href="detail.html" class="btn btn-sm btn-outline-primary">상세 보기</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>VP_1002</td>
+                                        <td>Door_Lock</td>
+                                        <td>BOOLEAN</td>
+                                        <td>READ_WRITE</td>
+                                        <td><span class="badge badge-warning">수정 검토중</span></td>
+                                        <td>2024-10-24 15:30</td>
+                                        <td><a href="detail.html" class="btn btn-sm btn-outline-primary">상세 보기</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>VP_1003</td>
+                                        <td>Tire_Pressure</td>
+                                        <td>FLOAT</td>
+                                        <td>READ</td>
+                                        <td><span class="badge badge-success">승인 완료</span></td>
+                                        <td>2024-10-20 11:20</td>
+                                        <td><a href="detail.html" class="btn btn-sm btn-outline-primary">상세 보기</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <ul class="pagination">
+                            <li class="page-item"><a class="page-link" href="#">이전</a></li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item"><a class="page-link" href="#">다음</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

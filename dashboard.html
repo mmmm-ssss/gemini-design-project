@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대시보드 - VPMS 웹 포탈</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="app-sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-brand">
+                    <span>VPMS</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="dashboard.html" class="nav-link active">
+                        <span class="nav-icon">📊</span>
+                        대시보드
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="list.html" class="nav-link">
+                        <span class="nav-icon">📋</span>
+                        Property 목록
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <span class="nav-icon">🔔</span>
+                        구독 설정
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="admin.html" class="nav-link">
+                        <span class="nav-icon">⚙️</span>
+                        관리자
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="header-left">
+                    <button class="btn-toggle-sidebar" id="sidebar-toggle">☰</button>
+                    <h2 class="h3 mb-0">대시보드</h2>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-primary">Admin</span>
+                    <div class="user-profile">
+                        <div class="avatar">H</div>
+                        <span>홍길동</span>
+                    </div>
+                    <a href="index.html" class="btn btn-sm btn-outline-primary ms-3">로그아웃</a>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <div class="app-content">
+                <div class="dashboard-stats">
+                    <div class="card stat-card">
+                        <div class="stat-icon primary">📝</div>
+                        <div class="stat-content">
+                            <h3>나의 생성 요청</h3>
+                            <div class="stat-value">12</div>
+                        </div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="stat-icon warning">⏳</div>
+                        <div class="stat-content">
+                            <h3>승인 대기중</h3>
+                            <div class="stat-value">5</div>
+                        </div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="stat-icon success">✅</div>
+                        <div class="stat-content">
+                            <h3>최근 승인 완료 (7일)</h3>
+                            <div class="stat-value">28</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">최근 요청 목록</h3>
+                        <a href="list.html" class="btn btn-sm btn-outline-primary">전체 보기</a>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table mb-0">
+                                <thead>
+                                    <tr>
+                                        <th>요청 ID</th>
+                                        <th>Property Name</th>
+                                        <th>요청 유형</th>
+                                        <th>상태</th>
+                                        <th>요청일</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>REQ-2024-001</td>
+                                        <td>Engine_Speed_Max</td>
+                                        <td><span class="badge badge-info">생성 (Create)</span></td>
+                                        <td><span class="status-dot pending"></span>승인 대기</td>
+                                        <td>2024-10-25 14:30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>REQ-2024-002</td>
+                                        <td>Door_Lock_Status</td>
+                                        <td><span class="badge badge-warning">수정 (Update)</span></td>
+                                        <td><span class="status-dot active"></span>승인 완료</td>
+                                        <td>2024-10-24 09:15</td>
+                                    </tr>
+                                    <tr>
+                                        <td>REQ-2024-003</td>
+                                        <td>Battery_Level</td>
+                                        <td><span class="badge badge-info">생성 (Create)</span></td>
+                                        <td><span class="status-dot deleted"></span>반려</td>
+                                        <td>2024-10-23 16:45</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>관리자 - VPMS 웹 포탈</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="app-sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-brand">
+                    <span>VPMS</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <span class="nav-icon">📊</span>
+                        대시보드
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="list.html" class="nav-link">
+                        <span class="nav-icon">📋</span>
+                        Property 목록
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <span class="nav-icon">🔔</span>
+                        구독 설정
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="admin.html" class="nav-link active">
+                        <span class="nav-icon">⚙️</span>
+                        관리자
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="header-left">
+                    <button class="btn-toggle-sidebar" id="sidebar-toggle">☰</button>
+                    <h2 class="h3 mb-0">사용자 권한 관리</h2>
+                </div>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <div class="avatar">H</div>
+                        <span>홍길동</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <div class="app-content">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">사용자 목록</h3>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table mb-0">
+                                <thead>
+                                    <tr>
+                                        <th>사번</th>
+                                        <th>이름</th>
+                                        <th>이메일</th>
+                                        <th>부서</th>
+                                        <th>권한 (Role)</th>
+                                        <th>관리</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>EMP001</td>
+                                        <td>홍길동</td>
+                                        <td>hong@hyundai.com</td>
+                                        <td>커넥티드카개발팀</td>
+                                        <td>
+                                            <select class="form-select form-select-sm" style="width: auto;">
+                                                <option selected>Admin</option>
+                                                <option>Member</option>
+                                                <option>Viewer</option>
+                                            </select>
+                                        </td>
+                                        <td><button class="btn btn-sm btn-primary">저장</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>EMP002</td>
+                                        <td>김철수</td>
+                                        <td>kim@hyundai.com</td>
+                                        <td>프론트엔드팀</td>
+                                        <td>
+                                            <select class="form-select form-select-sm" style="width: auto;">
+                                                <option>Admin</option>
+                                                <option selected>Member</option>
+                                                <option>Viewer</option>
+                                            </select>
+                                        </td>
+                                        <td><button class="btn btn-sm btn-primary">저장</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>EMP003</td>
+                                        <td>이영희</td>
+                                        <td>lee@hyundai.com</td>
+                                        <td>기획팀</td>
+                                        <td>
+                                            <select class="form-select form-select-sm" style="width: auto;">
+                                                <option>Admin</option>
+                                                <option>Member</option>
+                                                <option selected>Viewer</option>
+                                            </select>
+                                        </td>
+                                        <td><button class="btn btn-sm btn-primary">저장</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

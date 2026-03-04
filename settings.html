@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>구독 설정 - VPMS 웹 포탈</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="app-sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-brand">
+                    <span>VPMS</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <span class="nav-icon">📊</span>
+                        대시보드
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="list.html" class="nav-link">
+                        <span class="nav-icon">📋</span>
+                        Property 목록
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link active">
+                        <span class="nav-icon">🔔</span>
+                        구독 설정
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="admin.html" class="nav-link">
+                        <span class="nav-icon">⚙️</span>
+                        관리자
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="header-left">
+                    <button class="btn-toggle-sidebar" id="sidebar-toggle">☰</button>
+                    <h2 class="h3 mb-0">알림 및 구독 설정</h2>
+                </div>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <div class="avatar">H</div>
+                        <span>홍길동</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <div class="app-content">
+                <div class="detail-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">알림 채널 설정</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="settings-list">
+                                <li class="settings-item">
+                                    <div class="settings-info">
+                                        <h4>Email 알림</h4>
+                                        <p>상세 변경 내역 및 상태 업데이트 메일 수신</p>
+                                    </div>
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                </li>
+                                <li class="settings-item">
+                                    <div class="settings-info">
+                                        <h4>Web Push / In-App</h4>
+                                        <p>포털 접속 시 실시간 토스트 팝업 및 알림센터 메시지 표시</p>
+                                    </div>
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                </li>
+                                <li class="settings-item">
+                                    <div class="settings-info">
+                                        <h4>Slack 연동</h4>
+                                        <p>팀 채널 웹훅 연동으로 변경 사항 즉시 공유</p>
+                                    </div>
+                                    <label class="switch">
+                                        <input type="checkbox">
+                                        <span class="slider round"></span>
+                                    </label>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">알림 트리거 필터</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="settings-list">
+                                <li class="settings-item">
+                                    <div class="settings-info">
+                                        <h4>신규 생성 (Create)</h4>
+                                    </div>
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                </li>
+                                <li class="settings-item">
+                                    <div class="settings-info">
+                                        <h4>속성 변경 (Update)</h4>
+                                    </div>
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                </li>
+                                <li class="settings-item">
+                                    <div class="settings-info">
+                                        <h4>상태 변경 (Approve/Reject)</h4>
+                                    </div>
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                </li>
+                                <li class="settings-item">
+                                    <div class="settings-info">
+                                        <h4>본인 변경 제외 (Exclude Mine)</h4>
+                                    </div>
+                                    <label class="switch">
+                                        <input type="checkbox">
+                                        <span class="slider round"></span>
+                                    </label>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

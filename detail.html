@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상세 정보 - VPMS 웹 포탈</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="app-sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-brand">
+                    <span>VPMS</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <span class="nav-icon">📊</span>
+                        대시보드
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="list.html" class="nav-link active">
+                        <span class="nav-icon">📋</span>
+                        Property 목록
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <span class="nav-icon">🔔</span>
+                        구독 설정
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="admin.html" class="nav-link">
+                        <span class="nav-icon">⚙️</span>
+                        관리자
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="header-left">
+                    <button class="btn-toggle-sidebar" id="sidebar-toggle">☰</button>
+                    <a href="list.html" class="btn btn-sm btn-secondary me-3">← 목록으로</a>
+                    <h2 class="h3 mb-0">상세: VP_1001 (Engine_Speed)</h2>
+                </div>
+                <div class="header-right">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#updateModal">수정 요청</button>
+                    <button class="btn btn-outline-primary" id="subscribeBtn">구독하기</button>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <div class="app-content">
+                <div class="detail-grid">
+                    <!-- Left Column -->
+                    <div class="detail-main">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Property 기본 정보</h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="property-meta">
+                                    <div class="meta-item">
+                                        <div class="meta-label">ID</div>
+                                        <div class="meta-value">VP_1001</div>
+                                    </div>
+                                    <div class="meta-item">
+                                        <div class="meta-label">Name</div>
+                                        <div class="meta-value">Engine_Speed</div>
+                                    </div>
+                                    <div class="meta-item">
+                                        <div class="meta-label">Type</div>
+                                        <div class="meta-value">INT32</div>
+                                    </div>
+                                    <div class="meta-item">
+                                        <div class="meta-label">Access</div>
+                                        <div class="meta-value">READ</div>
+                                    </div>
+                                    <div class="meta-item">
+                                        <div class="meta-label">상태</div>
+                                        <div class="meta-value"><span class="badge badge-success">승인 완료</span></div>
+                                    </div>
+                                </div>
+
+                                <h4 class="h4 mt-4 mb-3">연결된 CAN 신호 목록</h4>
+                                <div class="table-responsive">
+                                    <table class="table">
+                                        <thead>
+                                            <tr>
+                                                <th>CAN Message</th>
+                                                <th>CAN Signal</th>
+                                                <th>Length</th>
+                                                <th>Scale</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>EMS_01</td>
+                                                <td>EngineRPM</td>
+                                                <td>16 bit</td>
+                                                <td>0.25</td>
+                                            </tr>
+                                            <tr>
+                                                <td>EMS_02</td>
+                                                <td>EngineStatus</td>
+                                                <td>8 bit</td>
+                                                <td>1</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="detail-sidebar">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">JIRA 변경 이력</h3>
+                            </div>
+                            <div class="card-body p-0">
+                                <div class="table-responsive">
+                                    <table class="table mb-0">
+                                        <thead>
+                                            <tr>
+                                                <th>작업일</th>
+                                                <th>내용</th>
+                                                <th>작업자</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>2024-10-25</td>
+                                                <td>Max Value 6000 -> 8000 수정</td>
+                                                <td>Kim</td>
+                                            </tr>
+                                            <tr>
+                                                <td>2024-10-10</td>
+                                                <td>Property 신규 생성</td>
+                                                <td>Lee</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Update Request Modal -->
+    <div class="modal-overlay" id="updateModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Property 수정 요청</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal">×</button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label class="form-label">Property ID</label>
+                        <input type="text" class="form-control" value="VP_1001" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">수정 내용 요약</label>
+                        <input type="text" class="form-control" placeholder="예: Max Value 증가">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">상세 사유 및 변경 값</label>
+                        <textarea class="form-control" rows="4"></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">취소</button>
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal">요청 등록</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('subscribeBtn').addEventListener('click', function () {
+            if (this.innerText === '구독하기') {
+                this.innerText = '구독중';
+                this.classList.replace('btn-outline-primary', 'btn-primary');
+            } else {
+                this.innerText = '구독하기';
+                this.classList.replace('btn-primary', 'btn-outline-primary');
+            }
+        });
+    </script>
+</body>
+
+</html>
