@@ -186,3 +186,9 @@
     font-weight: 800;
     letter-spacing: -0.5px;
 }
+
+.theme-toggle-absolute {
+    position: absolute;
+    top: var(--spacing-4);
+    right: var(--spacing-4);
+}
